@@ -1,18 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://akno-site.pages.dev/</loc>
+    <loc>https://akno.jp/</loc>
   </url>
   <url>
-    <loc>https://akno-site.pages.dev/gear/iphone-duo.html</loc>
+    <loc>https://akno.jp/gear/iphone-duo.html</loc>
   </url>
   <url>
-    <loc>https://akno-site.pages.dev/gear/macbook-pro-m5.html</loc>
+    <loc>https://akno.jp/gear/macbook-pro-m5.html</loc>
   </url>
   <url>
-    <loc>https://akno-site.pages.dev/gear/plaud-note-pro.html</loc>
+    <loc>https://akno.jp/gear/plaud-note-pro.html</loc>
   </url>
   <url>
-    <loc>https://akno-site.pages.dev/gear/lamdash-pro-5.html</loc>
+    <loc>https://akno.jp/gear/lamdash-pro-5.html</loc>
+  </url>
+  <url>
+    <loc>https://akno.jp/guideline.html</loc>
   </url>
 </urlset>
